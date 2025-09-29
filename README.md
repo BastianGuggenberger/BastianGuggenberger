@@ -1,6 +1,7 @@
 ## About me
 
-I am a masters student at the Vienna University of Technology, studying Technical Physics and Computational Science and Engineering.
+My name is Bastian Guggenberger, i am a masters student at the Vienna University of Technology, studying Technical Physics and Computational Science and Engineering.
+My special interest lies in the computational modeling of physics and engineering problems.
 
 ## Projects
 
